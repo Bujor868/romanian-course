@@ -1,0 +1,2441 @@
+{
+  "version": 1,
+  "lessons": {
+    "1-0": [
+      {
+        "id": "text-01",
+        "title": "Alfabetul limbii române",
+        "tab": "text",
+        "file": "vol-01/lesson-00/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 8.96,
+            "end": 102.33
+          }
+        ],
+        "durationSeconds": 93.432
+      },
+      {
+        "id": "practice-01",
+        "title": "缩写拼读与课堂用语",
+        "tab": "exercises",
+        "file": "vol-01/lesson-00/practice-01.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 105.18,
+            "end": 158.57
+          }
+        ],
+        "durationSeconds": 53.448
+      }
+    ],
+    "1-1": [
+      {
+        "id": "text-01",
+        "title": "Formule de salut la români",
+        "tab": "text",
+        "file": "vol-01/lesson-01/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 160.1,
+            "end": 200.51
+          }
+        ],
+        "durationSeconds": 40.464
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-01/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 201.78,
+            "end": 281.94
+          }
+        ],
+        "durationSeconds": 80.208
+      },
+      {
+        "id": "practice-01",
+        "title": "语音领读、朗读与听写",
+        "tab": "exercises",
+        "file": "vol-01/lesson-01/practice-01.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 281.98,
+            "end": 819.17
+          }
+        ],
+        "durationSeconds": 537.24
+      }
+    ],
+    "1-2": [
+      {
+        "id": "text-01",
+        "title": "Unde ești?",
+        "tab": "text",
+        "file": "vol-01/lesson-02/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 821.02,
+            "end": 848.55
+          }
+        ],
+        "durationSeconds": 27.6
+      },
+      {
+        "id": "text-02",
+        "title": "Ești student(ă)?",
+        "tab": "text",
+        "file": "vol-01/lesson-02/text-02/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 850.66,
+            "end": 873.57
+          }
+        ],
+        "durationSeconds": 22.968
+      },
+      {
+        "id": "text-03",
+        "title": "Dumneavoastră sunteți profesor?",
+        "tab": "text",
+        "file": "vol-01/lesson-02/text-03/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 875.48,
+            "end": 899.87
+          }
+        ],
+        "durationSeconds": 24.456
+      },
+      {
+        "id": "text-04",
+        "title": "Cine sunteți dumneavoastră?",
+        "tab": "text",
+        "file": "vol-01/lesson-02/text-04/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 902.3,
+            "end": 914.59
+          }
+        ],
+        "durationSeconds": 12.36
+      },
+      {
+        "id": "text-05",
+        "title": "Cine este acolo?",
+        "tab": "text",
+        "file": "vol-01/lesson-02/text-05/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 916.48,
+            "end": 926.71
+          }
+        ],
+        "durationSeconds": 10.296
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-02/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 928.56,
+            "end": 999.93
+          }
+        ],
+        "durationSeconds": 71.424
+      },
+      {
+        "id": "practice-01",
+        "title": "语音领读",
+        "tab": "exercises",
+        "file": "vol-01/lesson-02/practice-01.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 1002.5,
+            "end": 1572.03
+          }
+        ],
+        "durationSeconds": 569.592
+      },
+      {
+        "id": "practice-02",
+        "title": "朗读与听写",
+        "tab": "exercises",
+        "file": "vol-01/lesson-02/practice-02.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 1577.36,
+            "end": 2110.09
+          }
+        ],
+        "durationSeconds": 532.8
+      }
+    ],
+    "1-3": [
+      {
+        "id": "text-01",
+        "title": "De unde ești?",
+        "tab": "text",
+        "file": "vol-01/lesson-03/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 2112.0,
+            "end": 2175.91
+          }
+        ],
+        "durationSeconds": 63.96
+      },
+      {
+        "id": "text-02",
+        "title": "Dumneavoastră sunteți japonezi?",
+        "tab": "text",
+        "file": "vol-01/lesson-03/text-02/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 2177.98,
+            "end": 2190.01
+          }
+        ],
+        "durationSeconds": 12.096
+      },
+      {
+        "id": "text-03",
+        "title": "Cum vă numiți?",
+        "tab": "text",
+        "file": "vol-01/lesson-03/text-03/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 2191.86,
+            "end": 2213.51
+          }
+        ],
+        "durationSeconds": 21.72
+      },
+      {
+        "id": "text-04",
+        "title": "Vorbiți românește?",
+        "tab": "text",
+        "file": "vol-01/lesson-03/text-04/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 2214.92,
+            "end": 2231.45
+          }
+        ],
+        "durationSeconds": 16.584
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-03/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 2233.48,
+            "end": 2349.87
+          }
+        ],
+        "durationSeconds": 116.448
+      },
+      {
+        "id": "practice-01",
+        "title": "语音领读",
+        "tab": "exercises",
+        "file": "vol-01/lesson-03/practice-01.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 2351.36,
+            "end": 2697.25
+          }
+        ],
+        "durationSeconds": 345.96
+      },
+      {
+        "id": "practice-02",
+        "title": "朗读与听写",
+        "tab": "exercises",
+        "file": "vol-01/lesson-03/practice-02.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/1-3.mp3",
+            "start": 2697.58,
+            "end": 3140.676
+          }
+        ],
+        "durationSeconds": 443.16
+      }
+    ],
+    "1-4": [
+      {
+        "id": "text-01",
+        "title": "Ce scrii?",
+        "tab": "text",
+        "file": "vol-01/lesson-04/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 7.24,
+            "end": 34.47
+          }
+        ],
+        "durationSeconds": 27.288
+      },
+      {
+        "id": "text-02",
+        "title": "Ce este aici?",
+        "tab": "text",
+        "file": "vol-01/lesson-04/text-02/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 36.06,
+            "end": 60.31
+          }
+        ],
+        "durationSeconds": 24.312
+      },
+      {
+        "id": "text-03",
+        "title": "Acolo este un magazin?",
+        "tab": "text",
+        "file": "vol-01/lesson-04/text-03/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 61.94,
+            "end": 102.65
+          }
+        ],
+        "durationSeconds": 40.776
+      },
+      {
+        "id": "text-04",
+        "title": "Ce este acesta?",
+        "tab": "text",
+        "file": "vol-01/lesson-04/text-04/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 103.26,
+            "end": 171.61
+          }
+        ],
+        "durationSeconds": 68.4
+      },
+      {
+        "id": "text-05",
+        "title": "Când sunteți aici?",
+        "tab": "text",
+        "file": "vol-01/lesson-04/text-05/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 173.08,
+            "end": 192.63
+          }
+        ],
+        "durationSeconds": 19.608
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-04/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 194.26,
+            "end": 299.51
+          }
+        ],
+        "durationSeconds": 105.312
+      },
+      {
+        "id": "practice-01",
+        "title": "语音领读",
+        "tab": "exercises",
+        "file": "vol-01/lesson-04/practice-01.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 301.04,
+            "end": 777.29
+          }
+        ],
+        "durationSeconds": 476.304
+      },
+      {
+        "id": "practice-02",
+        "title": "朗读与听写",
+        "tab": "exercises",
+        "file": "vol-01/lesson-04/practice-02.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 779.64,
+            "end": 976.07
+          }
+        ],
+        "durationSeconds": 196.488
+      }
+    ],
+    "1-5": [
+      {
+        "id": "text-01",
+        "title": "Câți prieteni ai?",
+        "tab": "text",
+        "file": "vol-01/lesson-05/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 980.28,
+            "end": 1022.71
+          }
+        ],
+        "durationSeconds": 42.48
+      },
+      {
+        "id": "text-02",
+        "title": "Acest băiat nu este student?",
+        "tab": "text",
+        "file": "vol-01/lesson-05/text-02/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 1024.26,
+            "end": 1054.71
+          }
+        ],
+        "durationSeconds": 30.504
+      },
+      {
+        "id": "text-03",
+        "title": "Unde este dicționarul acela?",
+        "tab": "text",
+        "file": "vol-01/lesson-05/text-03/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 1056.14,
+            "end": 1086.51
+          }
+        ],
+        "durationSeconds": 30.432
+      },
+      {
+        "id": "text-04",
+        "title": "El are o valiză",
+        "tab": "text",
+        "file": "vol-01/lesson-05/text-04/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 1088.68,
+            "end": 1125.71
+          }
+        ],
+        "durationSeconds": 37.08
+      },
+      {
+        "id": "text-05",
+        "title": "Dumneavoastră sunteți inginer sau medic?",
+        "tab": "text",
+        "file": "vol-01/lesson-05/text-05/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 1127.48,
+            "end": 1161.29
+          }
+        ],
+        "durationSeconds": 33.864
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-05/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 1162.92,
+            "end": 1275.37
+          }
+        ],
+        "durationSeconds": 112.512
+      },
+      {
+        "id": "practice-01",
+        "title": "语音领读与朗读练习",
+        "tab": "exercises",
+        "file": "vol-01/lesson-05/practice-01.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 1277.08,
+            "end": 1904.11
+          }
+        ],
+        "durationSeconds": 627.096
+      }
+    ],
+    "1-6": [
+      {
+        "id": "text-01",
+        "title": "Sunt student la limba română",
+        "tab": "text",
+        "file": "vol-01/lesson-06/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 1905.66,
+            "end": 1998.31
+          }
+        ],
+        "durationSeconds": 92.712
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-06/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 2000.18,
+            "end": 2297.85
+          }
+        ],
+        "durationSeconds": 297.72
+      },
+      {
+        "id": "practice-01",
+        "title": "拼读练习与课堂用语",
+        "tab": "exercises",
+        "file": "vol-01/lesson-06/practice-01.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/4-6.mp3",
+            "start": 2300.08,
+            "end": 3152.26
+          }
+        ],
+        "durationSeconds": 852.24
+      }
+    ],
+    "1-7": [
+      {
+        "id": "text-01",
+        "title": "La telefon（原录音缺开场几句）",
+        "tab": "text",
+        "file": "vol-01/lesson-07/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 0,
+            "end": 84.23
+          }
+        ],
+        "durationSeconds": 84.288
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-07/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 85.68,
+            "end": 247.67
+          }
+        ],
+        "durationSeconds": 162.048
+      },
+      {
+        "id": "practice-01",
+        "title": "听写 · Suntem de o săptămână în Sinaia",
+        "tab": "exercises",
+        "file": "vol-01/lesson-07/practice-01.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 249.44,
+            "end": 338.67
+          }
+        ],
+        "durationSeconds": 89.28
+      }
+    ],
+    "1-8": [
+      {
+        "id": "text-01",
+        "title": "Cât este ceasul?",
+        "tab": "text",
+        "file": "vol-01/lesson-08/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 341.08,
+            "end": 370.33
+          }
+        ],
+        "durationSeconds": 29.304
+      },
+      {
+        "id": "text-02",
+        "title": "Ce zi este astăzi?",
+        "tab": "text",
+        "file": "vol-01/lesson-08/text-02/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 372.98,
+            "end": 388.01
+          }
+        ],
+        "durationSeconds": 15.096
+      },
+      {
+        "id": "text-03",
+        "title": "Invitație",
+        "tab": "text",
+        "file": "vol-01/lesson-08/text-03/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 388.48,
+            "end": 422.47
+          }
+        ],
+        "durationSeconds": 34.056
+      },
+      {
+        "id": "text-04",
+        "title": "Ah, vasele murdare!",
+        "tab": "text",
+        "file": "vol-01/lesson-08/text-04/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 424.6,
+            "end": 447.01
+          }
+        ],
+        "durationSeconds": 22.464
+      },
+      {
+        "id": "text-05",
+        "title": "Examen de conducere",
+        "tab": "text",
+        "file": "vol-01/lesson-08/text-05/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 449.28,
+            "end": 472.05
+          }
+        ],
+        "durationSeconds": 22.824
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-08/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 474.62,
+            "end": 620.89
+          }
+        ],
+        "durationSeconds": 146.328
+      },
+      {
+        "id": "practice-01",
+        "title": "听写 · Poți merge cu mine?",
+        "tab": "exercises",
+        "file": "vol-01/lesson-08/practice-01.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 621.24,
+            "end": 676.01
+          }
+        ],
+        "durationSeconds": 54.84
+      }
+    ],
+    "1-9": [
+      {
+        "id": "text-01",
+        "title": "Anotimpurile anului",
+        "tab": "text",
+        "file": "vol-01/lesson-09/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 678.38,
+            "end": 832.67
+          }
+        ],
+        "durationSeconds": 154.344
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-09/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 834.44,
+            "end": 1016.33
+          }
+        ],
+        "durationSeconds": 181.944
+      },
+      {
+        "id": "practice-01",
+        "title": "听写",
+        "tab": "exercises",
+        "file": "vol-01/lesson-09/practice-01.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 1017.02,
+            "end": 1112.03
+          }
+        ],
+        "durationSeconds": 95.064
+      }
+    ],
+    "1-10": [
+      {
+        "id": "text-01",
+        "title": "Familia mea",
+        "tab": "text",
+        "file": "vol-01/lesson-10/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 1114.96,
+            "end": 1255.61
+          }
+        ],
+        "durationSeconds": 140.712
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-10/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 1257.16,
+            "end": 1462.45
+          }
+        ],
+        "durationSeconds": 205.344
+      },
+      {
+        "id": "practice-01",
+        "title": "听写 · Familia mea",
+        "tab": "exercises",
+        "file": "vol-01/lesson-10/practice-01.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 1464.76,
+            "end": 1585.33
+          }
+        ],
+        "durationSeconds": 120.624
+      }
+    ],
+    "1-11": [
+      {
+        "id": "text-01",
+        "title": "După cumpărături",
+        "tab": "text",
+        "file": "vol-01/lesson-11/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 1591.8,
+            "end": 1730.41
+          }
+        ],
+        "durationSeconds": 138.672
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-11/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 1731.9,
+            "end": 1949.63
+          }
+        ],
+        "durationSeconds": 217.8
+      },
+      {
+        "id": "supplement-01",
+        "title": "Să nu uităm",
+        "tab": "supplements",
+        "file": "vol-01/lesson-11/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 1951.94,
+            "end": 2025.43
+          }
+        ],
+        "durationSeconds": 73.56
+      }
+    ],
+    "1-12": [
+      {
+        "id": "text-01",
+        "title": "La ora de curs și în pauză",
+        "tab": "text",
+        "file": "vol-01/lesson-12/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 2028.72,
+            "end": 2176.41
+          }
+        ],
+        "durationSeconds": 147.744
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-12/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 2178.04,
+            "end": 2308.57
+          }
+        ],
+        "durationSeconds": 130.584
+      },
+      {
+        "id": "supplement-01",
+        "title": "Felicitări de Crăciun",
+        "tab": "supplements",
+        "file": "vol-01/lesson-12/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 2310.7,
+            "end": 2407.29
+          }
+        ],
+        "durationSeconds": 96.648
+      }
+    ],
+    "1-13": [
+      {
+        "id": "text-01",
+        "title": "Programul zilnic",
+        "tab": "text",
+        "file": "vol-01/lesson-13/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 2408.96,
+            "end": 2587.89
+          }
+        ],
+        "durationSeconds": 178.992
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-13/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 2588.94,
+            "end": 2785.95
+          }
+        ],
+        "durationSeconds": 197.064
+      },
+      {
+        "id": "supplement-01",
+        "title": "Program zilnic",
+        "tab": "supplements",
+        "file": "vol-01/lesson-13/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 2787.76,
+            "end": 2909.67
+          }
+        ],
+        "durationSeconds": 121.968
+      }
+    ],
+    "1-14": [
+      {
+        "id": "text-01",
+        "title": "În vizită la prieteni",
+        "tab": "text",
+        "file": "vol-01/lesson-14/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 2910.94,
+            "end": 3044.67
+          }
+        ],
+        "durationSeconds": 133.8
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-14/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 3045.96,
+            "end": 3170.47
+          }
+        ],
+        "durationSeconds": 124.56
+      },
+      {
+        "id": "supplement-01",
+        "title": "Am fost punctual",
+        "tab": "supplements",
+        "file": "vol-01/lesson-14/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/7-14.mp3",
+            "start": 3172.16,
+            "end": 3270.38
+          }
+        ],
+        "durationSeconds": 98.28
+      }
+    ],
+    "1-15": [
+      {
+        "id": "text-01",
+        "title": "Poftă bună!",
+        "tab": "text",
+        "file": "vol-01/lesson-15/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 9.1,
+            "end": 171.29
+          }
+        ],
+        "durationSeconds": 162.24
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-15/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 172.38,
+            "end": 375.05
+          }
+        ],
+        "durationSeconds": 202.728
+      },
+      {
+        "id": "supplement-01",
+        "title": "La restaurant",
+        "tab": "supplements",
+        "file": "vol-01/lesson-15/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 375.86,
+            "end": 485.31
+          }
+        ],
+        "durationSeconds": 109.512
+      }
+    ],
+    "1-16": [
+      {
+        "id": "text-01",
+        "title": "La poștă",
+        "tab": "text",
+        "file": "vol-01/lesson-16/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 485.98,
+            "end": 666.43
+          }
+        ],
+        "durationSeconds": 180.504
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-16/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 667.44,
+            "end": 834.33
+          }
+        ],
+        "durationSeconds": 166.944
+      },
+      {
+        "id": "supplement-01",
+        "title": "Desene",
+        "tab": "supplements",
+        "file": "vol-01/lesson-16/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 836.32,
+            "end": 932.33
+          }
+        ],
+        "durationSeconds": 96.072
+      }
+    ],
+    "1-17": [
+      {
+        "id": "text-01",
+        "title": "La spectacol",
+        "tab": "text",
+        "file": "vol-01/lesson-17/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 934.1,
+            "end": 1124.71
+          }
+        ],
+        "durationSeconds": 190.68
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-17/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 1125.8,
+            "end": 1332.61
+          }
+        ],
+        "durationSeconds": 206.88
+      },
+      {
+        "id": "supplement-01",
+        "title": "La spectacol",
+        "tab": "supplements",
+        "file": "vol-01/lesson-17/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 1334.9,
+            "end": 1438.69
+          }
+        ],
+        "durationSeconds": 103.848
+      }
+    ],
+    "1-18": [
+      {
+        "id": "text-01",
+        "title": "O aniversare",
+        "tab": "text",
+        "file": "vol-01/lesson-18/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 1440.22,
+            "end": 1601.25
+          }
+        ],
+        "durationSeconds": 161.088
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-18/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 1602.82,
+            "end": 1742.61
+          }
+        ],
+        "durationSeconds": 139.848
+      },
+      {
+        "id": "supplement-01",
+        "title": "Cum să mă îmbrac?",
+        "tab": "supplements",
+        "file": "vol-01/lesson-18/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 1755.08,
+            "end": 1933.03
+          }
+        ],
+        "durationSeconds": 178.008
+      }
+    ],
+    "1-19": [
+      {
+        "id": "text-01",
+        "title": "La doctor",
+        "tab": "text",
+        "file": "vol-01/lesson-19/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 1934.32,
+            "end": 2159.63
+          }
+        ],
+        "durationSeconds": 225.36
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-19/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 2160.78,
+            "end": 2365.05
+          }
+        ],
+        "durationSeconds": 204.336
+      },
+      {
+        "id": "supplement-01",
+        "title": "Dialoguri",
+        "tab": "supplements",
+        "file": "vol-01/lesson-19/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 2366.98,
+            "end": 2529.59
+          }
+        ],
+        "durationSeconds": 162.672
+      }
+    ],
+    "1-20": [
+      {
+        "id": "text-01",
+        "title": "Un meci transmis la televizor",
+        "tab": "text",
+        "file": "vol-01/lesson-20/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 2529.6,
+            "end": 2752.53
+          }
+        ],
+        "durationSeconds": 222.984
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-01/lesson-20/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 2753.68,
+            "end": 2994.91
+          }
+        ],
+        "durationSeconds": 241.296
+      },
+      {
+        "id": "supplement-01",
+        "title": "O zi… sportivă!",
+        "tab": "supplements",
+        "file": "vol-01/lesson-20/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第一册/15-20.mp3",
+            "start": 2995.76,
+            "end": 3131.1
+          }
+        ],
+        "durationSeconds": 135.408
+      }
+    ],
+    "2-1": [
+      {
+        "id": "text-01",
+        "title": "Universitatea de Limbi Străine din Beijing",
+        "tab": "text",
+        "file": "vol-02/lesson-01/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 8.54,
+            "end": 225.55
+          }
+        ],
+        "durationSeconds": 217.08
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-01/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 226.42,
+            "end": 480.21
+          }
+        ],
+        "durationSeconds": 253.848
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-01/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 481.8,
+            "end": 641.67
+          }
+        ],
+        "durationSeconds": 159.936
+      },
+      {
+        "id": "supplement-01",
+        "title": "ACTIVITĂȚI UNIVERSITARE",
+        "tab": "supplements",
+        "file": "vol-02/lesson-01/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 643.54,
+            "end": 743.77
+          }
+        ],
+        "durationSeconds": 100.296
+      }
+    ],
+    "2-2": [
+      {
+        "id": "text-01",
+        "title": "O scrisoare",
+        "tab": "text",
+        "file": "vol-02/lesson-02/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 745.72,
+            "end": 933.57
+          }
+        ],
+        "durationSeconds": 187.92
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-02/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 934.66,
+            "end": 1100.59
+          }
+        ],
+        "durationSeconds": 165.984
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-02/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 1102.42,
+            "end": 1312.13
+          }
+        ],
+        "durationSeconds": 209.76
+      },
+      {
+        "id": "supplement-01",
+        "title": "O CĂLĂTORIE",
+        "tab": "supplements",
+        "file": "vol-02/lesson-02/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 1314.4,
+            "end": 1435.61
+          }
+        ],
+        "durationSeconds": 121.272
+      }
+    ],
+    "2-3": [
+      {
+        "id": "text-01",
+        "title": "La Biblioteca Națională din China",
+        "tab": "text",
+        "file": "vol-02/lesson-03/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 1437.08,
+            "end": 1677.61
+          }
+        ],
+        "durationSeconds": 240.6
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-03/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 1683.4,
+            "end": 1908.57
+          }
+        ],
+        "durationSeconds": 225.24
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-03/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 1910.36,
+            "end": 2058.47
+          }
+        ],
+        "durationSeconds": 148.176
+      },
+      {
+        "id": "supplement-01",
+        "title": "LA BIBLIOTECĂ",
+        "tab": "supplements",
+        "file": "vol-02/lesson-03/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 2060.84,
+            "end": 2167.67
+          }
+        ],
+        "durationSeconds": 106.896
+      }
+    ],
+    "2-4": [
+      {
+        "id": "text-01",
+        "title": "Televizorul și viața noastră",
+        "tab": "text",
+        "file": "vol-02/lesson-04/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 2169.84,
+            "end": 2367.19
+          }
+        ],
+        "durationSeconds": 197.4
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-04/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 2368.82,
+            "end": 2653.39
+          }
+        ],
+        "durationSeconds": 284.64
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-04/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 2654.92,
+            "end": 2818.35
+          }
+        ],
+        "durationSeconds": 163.488
+      },
+      {
+        "id": "supplement-01",
+        "title": "ÎN FAȚA TELEVIZORULUI",
+        "tab": "supplements",
+        "file": "vol-02/lesson-04/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 2820.64,
+            "end": 2924.51
+          }
+        ],
+        "durationSeconds": 103.92
+      }
+    ],
+    "2-5": [
+      {
+        "id": "text-01",
+        "title": "România",
+        "tab": "text",
+        "file": "vol-02/lesson-05/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 2926.14,
+            "end": 3147.75
+          }
+        ],
+        "durationSeconds": 221.664
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-05/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 1.mp3",
+            "start": 3149.5,
+            "end": 3405.427
+          }
+        ],
+        "durationSeconds": 255.984
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-05/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 7.68,
+            "end": 287.61
+          }
+        ],
+        "durationSeconds": 279.984
+      },
+      {
+        "id": "supplement-01",
+        "title": "PRIN BUCUREȘTI",
+        "tab": "supplements",
+        "file": "vol-02/lesson-05/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 289.32,
+            "end": 410.73
+          }
+        ],
+        "durationSeconds": 121.464
+      }
+    ],
+    "2-6": [
+      {
+        "id": "text-01",
+        "title": "Din istoria României",
+        "tab": "text",
+        "file": "vol-02/lesson-06/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 413.48,
+            "end": 640.55
+          }
+        ],
+        "durationSeconds": 227.136
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-06/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 641.74,
+            "end": 852.25
+          }
+        ],
+        "durationSeconds": 210.576
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-06/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 854.1,
+            "end": 1092.29
+          }
+        ],
+        "durationSeconds": 238.248
+      },
+      {
+        "id": "supplement-01",
+        "title": "DE SĂRBĂTORI",
+        "tab": "supplements",
+        "file": "vol-02/lesson-06/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 1094.22,
+            "end": 1218.11
+          }
+        ],
+        "durationSeconds": 123.96
+      }
+    ],
+    "2-7": [
+      {
+        "id": "text-01",
+        "title": "Buchetul de flori",
+        "tab": "text",
+        "file": "vol-02/lesson-07/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 1220.2,
+            "end": 1450.57
+          }
+        ],
+        "durationSeconds": 230.424
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-07/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 1451.72,
+            "end": 1661.25
+          }
+        ],
+        "durationSeconds": 209.592
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-07/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 1661.4,
+            "end": 1922.53
+          }
+        ],
+        "durationSeconds": 261.192
+      },
+      {
+        "id": "supplement-01",
+        "title": "CÂND SPUI ROMÂNIA",
+        "tab": "supplements",
+        "file": "vol-02/lesson-07/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 1924.16,
+            "end": 1992.09
+          }
+        ],
+        "durationSeconds": 67.992
+      }
+    ],
+    "2-8": [
+      {
+        "id": "text-01",
+        "title": "Arta românească",
+        "tab": "text",
+        "file": "vol-02/lesson-08/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 1993.52,
+            "end": 2213.95
+          }
+        ],
+        "durationSeconds": 220.488
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-08/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 2215.12,
+            "end": 2483.95
+          }
+        ],
+        "durationSeconds": 268.896
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-08/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 2485.18,
+            "end": 2741.53
+          }
+        ],
+        "durationSeconds": 256.416
+      },
+      {
+        "id": "supplement-01",
+        "title": "CÂND MERGEM LA TEATRU…",
+        "tab": "supplements",
+        "file": "vol-02/lesson-08/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 2743.34,
+            "end": 2882.43
+          }
+        ],
+        "durationSeconds": 139.152
+      }
+    ],
+    "2-9": [
+      {
+        "id": "text-01",
+        "title": "Recunoștința șarpelui",
+        "tab": "text",
+        "file": "vol-02/lesson-09/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 2883.42,
+            "end": 3070.93
+          }
+        ],
+        "durationSeconds": 187.56
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-09/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 3072.14,
+            "end": 3199.61
+          }
+        ],
+        "durationSeconds": 127.536
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-09/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 2.mp3",
+            "start": 3200.8,
+            "end": 3458.04
+          }
+        ],
+        "durationSeconds": 257.304
+      },
+      {
+        "id": "supplement-01",
+        "title": "SUFLĂ ÎNCĂ O DATĂ!",
+        "tab": "supplements",
+        "file": "vol-02/lesson-09/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 7.96,
+            "end": 83.47
+          }
+        ],
+        "durationSeconds": 75.576
+      }
+    ],
+    "2-10": [
+      {
+        "id": "text-01",
+        "title": "Literatura română",
+        "tab": "text",
+        "file": "vol-02/lesson-10/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 84.96,
+            "end": 373.95
+          }
+        ],
+        "durationSeconds": 289.056
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-10/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 375.48,
+            "end": 598.49
+          }
+        ],
+        "durationSeconds": 223.08
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-10/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 600.84,
+            "end": 798.77
+          }
+        ],
+        "durationSeconds": 198.0
+      },
+      {
+        "id": "supplement-01",
+        "title": "ORIGINEA LIMBII ROMÂNE",
+        "tab": "supplements",
+        "file": "vol-02/lesson-10/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 802.02,
+            "end": 913.09
+          }
+        ],
+        "durationSeconds": 111.12
+      }
+    ],
+    "2-11": [
+      {
+        "id": "text-01",
+        "title": "Primii pași în facultate",
+        "tab": "text",
+        "file": "vol-02/lesson-11/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 915.78,
+            "end": 1186.25
+          }
+        ],
+        "durationSeconds": 270.528
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-11/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 1187.88,
+            "end": 1455.69
+          }
+        ],
+        "durationSeconds": 267.864
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-11/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 1456.6,
+            "end": 1733.09
+          }
+        ],
+        "durationSeconds": 276.552
+      },
+      {
+        "id": "supplement-01",
+        "title": "CURS",
+        "tab": "supplements",
+        "file": "vol-02/lesson-11/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 1734.86,
+            "end": 1920.81
+          }
+        ],
+        "durationSeconds": 186.0
+      }
+    ],
+    "2-12": [
+      {
+        "id": "text-01",
+        "title": "Știința românească",
+        "tab": "text",
+        "file": "vol-02/lesson-12/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 1922.74,
+            "end": 2208.49
+          }
+        ],
+        "durationSeconds": 285.816
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-12/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 2208.66,
+            "end": 2394.44
+          }
+        ],
+        "durationSeconds": 185.832
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-12/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 2394.48,
+            "end": 2626.57
+          }
+        ],
+        "durationSeconds": 232.152
+      },
+      {
+        "id": "supplement-01",
+        "title": "EXPRESIE CELEBRĂ",
+        "tab": "supplements",
+        "file": "vol-02/lesson-12/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 2628.2,
+            "end": 2758.87
+          }
+        ],
+        "durationSeconds": 130.728
+      }
+    ],
+    "2-13": [
+      {
+        "id": "text-01",
+        "title": "Agricultura și industria din România",
+        "tab": "text",
+        "file": "vol-02/lesson-13/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 3.mp3",
+            "start": 2760.48,
+            "end": 3021.88
+          }
+        ],
+        "durationSeconds": 261.456
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-13/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 0,
+            "end": 223.89
+          }
+        ],
+        "durationSeconds": 223.944
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-13/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 225.66,
+            "end": 458.35
+          }
+        ],
+        "durationSeconds": 232.752
+      },
+      {
+        "id": "supplement-01",
+        "title": "PODGORII",
+        "tab": "supplements",
+        "file": "vol-02/lesson-13/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 460.1,
+            "end": 598.29
+          }
+        ],
+        "durationSeconds": 138.24
+      }
+    ],
+    "2-14": [
+      {
+        "id": "text-01",
+        "title": "Prometeu aduce oamenilor focul",
+        "tab": "text",
+        "file": "vol-02/lesson-14/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 600.0,
+            "end": 869.75
+          }
+        ],
+        "durationSeconds": 269.808
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-14/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 871.18,
+            "end": 1085.99
+          }
+        ],
+        "durationSeconds": 214.872
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-14/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 1087.34,
+            "end": 1398.59
+          }
+        ],
+        "durationSeconds": 311.304
+      },
+      {
+        "id": "supplement-01",
+        "title": "BRÂNCUȘI",
+        "tab": "supplements",
+        "file": "vol-02/lesson-14/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 1400.6,
+            "end": 1530.73
+          }
+        ],
+        "durationSeconds": 130.2
+      }
+    ],
+    "2-15": [
+      {
+        "id": "text-01",
+        "title": "Republica Populară Chineză",
+        "tab": "text",
+        "file": "vol-02/lesson-15/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 1533.12,
+            "end": 1838.27
+          }
+        ],
+        "durationSeconds": 305.208
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-15/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 1840.82,
+            "end": 2055.95
+          }
+        ],
+        "durationSeconds": 215.184
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-15/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 2057.18,
+            "end": 2246.01
+          }
+        ],
+        "durationSeconds": 188.88
+      },
+      {
+        "id": "supplement-01",
+        "title": "Mediul ambiant",
+        "tab": "supplements",
+        "file": "vol-02/lesson-15/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 2247.62,
+            "end": 2379.65
+          }
+        ],
+        "durationSeconds": 132.096
+      }
+    ],
+    "2-16": [
+      {
+        "id": "text-01",
+        "title": "Frumusețile Beijingului",
+        "tab": "text",
+        "file": "vol-02/lesson-16/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 2381.28,
+            "end": 2685.67
+          }
+        ],
+        "durationSeconds": 304.44
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-16/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 2687.24,
+            "end": 2862.95
+          }
+        ],
+        "durationSeconds": 175.776
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-16/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 2864.74,
+            "end": 3105.99
+          }
+        ],
+        "durationSeconds": 241.32
+      },
+      {
+        "id": "supplement-01",
+        "title": "București",
+        "tab": "supplements",
+        "file": "vol-02/lesson-16/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 4.mp3",
+            "start": 3107.66,
+            "end": 3360.2
+          }
+        ],
+        "durationSeconds": 252.6
+      }
+    ],
+    "2-17": [
+      {
+        "id": "text-01",
+        "title": "Palatul Imperial din Beijing",
+        "tab": "text",
+        "file": "vol-02/lesson-17/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 5.mp3",
+            "start": 9.54,
+            "end": 327.75
+          }
+        ],
+        "durationSeconds": 318.264
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-17/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 5.mp3",
+            "start": 329.24,
+            "end": 501.53
+          }
+        ],
+        "durationSeconds": 172.344
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-17/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 5.mp3",
+            "start": 502.82,
+            "end": 772.07
+          }
+        ],
+        "durationSeconds": 269.304
+      },
+      {
+        "id": "supplement-01",
+        "title": "Palatul Cantacuzino",
+        "tab": "supplements",
+        "file": "vol-02/lesson-17/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 5.mp3",
+            "start": 773.98,
+            "end": 1001.13
+          }
+        ],
+        "durationSeconds": 227.208
+      }
+    ],
+    "2-18": [
+      {
+        "id": "text-01",
+        "title": "Marele Zid",
+        "tab": "text",
+        "file": "vol-02/lesson-18/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 5.mp3",
+            "start": 1003.0,
+            "end": 1298.43
+          }
+        ],
+        "durationSeconds": 295.488
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-18/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 5.mp3",
+            "start": 1300.18,
+            "end": 1474.07
+          }
+        ],
+        "durationSeconds": 173.952
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-18/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 5.mp3",
+            "start": 1475.16,
+            "end": 1664.65
+          }
+        ],
+        "durationSeconds": 189.552
+      },
+      {
+        "id": "supplement-01",
+        "title": "Circulație, poliție (rutieră), permis de conducere…",
+        "tab": "supplements",
+        "file": "vol-02/lesson-18/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 5.mp3",
+            "start": 1671.32,
+            "end": 1814.37
+          }
+        ],
+        "durationSeconds": 143.112
+      }
+    ],
+    "2-19": [
+      {
+        "id": "text-01",
+        "title": "Din cultura și civilizația chineză veche",
+        "tab": "text",
+        "file": "vol-02/lesson-19/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 5.mp3",
+            "start": 1816.02,
+            "end": 2117.69
+          }
+        ],
+        "durationSeconds": 301.728
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-19/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 5.mp3",
+            "start": 2118.86,
+            "end": 2374.99
+          }
+        ],
+        "durationSeconds": 256.2
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-19/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 5.mp3",
+            "start": 2376.96,
+            "end": 2663.57
+          }
+        ],
+        "durationSeconds": 286.68
+      },
+      {
+        "id": "supplement-01",
+        "title": "Bun venit la bord!",
+        "tab": "supplements",
+        "file": "vol-02/lesson-19/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 5.mp3",
+            "start": 2664.96,
+            "end": 2847.89
+          }
+        ],
+        "durationSeconds": 183.0
+      }
+    ],
+    "2-20": [
+      {
+        "id": "text-01",
+        "title": "Taiwan — insula comorilor",
+        "tab": "text",
+        "file": "vol-02/lesson-20/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 5.mp3",
+            "start": 2851.14,
+            "end": 3153.2
+          }
+        ],
+        "durationSeconds": 302.112
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-20/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 6.mp3",
+            "start": 4.0,
+            "end": 218.57
+          }
+        ],
+        "durationSeconds": 214.632
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-20/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 6.mp3",
+            "start": 219.8,
+            "end": 467.85
+          }
+        ],
+        "durationSeconds": 248.112
+      },
+      {
+        "id": "supplement-01",
+        "title": "Bine ați venit în România",
+        "tab": "supplements",
+        "file": "vol-02/lesson-20/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 6.mp3",
+            "start": 469.42,
+            "end": 818.97
+          }
+        ],
+        "durationSeconds": 349.608
+      }
+    ],
+    "2-21": [
+      {
+        "id": "text-01",
+        "title": "Arta succesului",
+        "tab": "text",
+        "file": "vol-02/lesson-21/text-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 6.mp3",
+            "start": 820.4,
+            "end": 1129.63
+          }
+        ],
+        "durationSeconds": 309.288
+      },
+      {
+        "id": "vocabulary",
+        "title": "Vocabular",
+        "tab": "vocabulary",
+        "file": "vol-02/lesson-21/vocabulary.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 6.mp3",
+            "start": 1130.58,
+            "end": 1400.51
+          }
+        ],
+        "durationSeconds": 270.0
+      },
+      {
+        "id": "expressions",
+        "title": "Cuvinte, locuțiuni și expresii",
+        "tab": "expressions",
+        "file": "vol-02/lesson-21/expressions.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 6.mp3",
+            "start": 1401.64,
+            "end": 1619.25
+          }
+        ],
+        "durationSeconds": 217.68
+      },
+      {
+        "id": "supplement-01",
+        "title": "Camerele de comerț și industrie",
+        "tab": "supplements",
+        "file": "vol-02/lesson-21/supplement-01/reading.mp3",
+        "sourceParts": [
+          {
+            "source": "第二册/第二册 6.mp3",
+            "start": 1621.56,
+            "end": 1815.86
+          }
+        ],
+        "durationSeconds": 194.352
+      }
+    ]
+  }
+}
