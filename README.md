@@ -10,12 +10,14 @@
 
 ```sh
 python3 build.py
-rsync -a index.html README.md textbook audio/index.json dist/
+rsync -a index.html README.md robots.txt textbook audio/index.json dist/
 rsync -a audio/vol-01 audio/vol-02 dist/audio/
 cd dist && git add -A && git commit -m "更新课程内容" && git push
 ```
 
 `dist/` 是发布目录，完全由 `build.py` 生成，可以随时删除重建。第一次在新机器上更新时，先在项目里执行 `git clone https://github.com/Bujor868/romanian-course.git dist`，再把上面命令里的文件同步进去。推送后 GitHub Pages 约一分钟内自动重建。
+
+站点根目录的 `robots.txt` 禁止搜索引擎抓取，课程只通过分享链接进入。GitHub Pages 本身不提供密码或登录，凡是拿到链接的人都能打开；需要真正限制访问时，只能改用支持访问控制（如 Cloudflare Access 邮箱验证）的托管方式。
 
 ## 打开课程
 
