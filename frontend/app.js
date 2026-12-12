@@ -4,8 +4,9 @@ if (!client?.data) {
     "课程材料未加载。请下载并解压整个课程文件夹，再双击里面的 index.html。";
   throw new Error("Course data is missing");
 }
-const { domains, groups, topics, lessons, sources, relations, materials, tabNames, volumeNames, shortcuts, bookPages,
+const { domains, groups, topics, lessons, sources, relations, materials, tabNames, volumeNames, shortcuts,
   indexes } = client.data;
+let bookPages = client.data.bookPages ?? {};
 const domainById = Object.fromEntries(domains.map(domain => [domain.id, domain]));
 const byId = Object.fromEntries(groups.map(group => [group.id, group]));
 const sections = Object.fromEntries(groups.flatMap(group => group.sections.map(section => [section.id, { ...section, group: group.id }])));
@@ -20,10 +21,23 @@ const sidebar = h("sidebar"), directoryButton = h("nav-toggle");
 const detailPane = h("detail-panel"), closeDetailButton = h("close-detail");
 const graphPanel = h("main-view");
 const pageReader = h("page-reader");
-const volumeGlossaries = indexes.glossaries;
+let volumeGlossaries = indexes.glossaries ?? {};
 const romanianOrder = new Intl.Collator("ro");
-for (const entries of Object.values(volumeGlossaries)) {
-  entries.sort((a, b) => romanianOrder.compare(a.word, b.word) || a.number - b.number);
+function sortGlossaries() {
+  for (const entries of Object.values(volumeGlossaries)) {
+    entries.sort((a, b) => romanianOrder.compare(a.word, b.word) || a.number - b.number);
+  }
+}
+sortGlossaries();
+
+let glossariesLoading = null;
+function ensureGlossaries() {
+  if (Object.keys(volumeGlossaries).length) return Promise.resolve();
+  glossariesLoading ??= loadScript("./backend/glossaries.js").then(() => {
+    volumeGlossaries = client.data.indexes.glossaries ?? {};
+    sortGlossaries();
+  }).catch(() => {});
+  return glossariesLoading;
 }
 const bookAppendices = indexes.appendices;
 const glossaryPageSize = 60;
@@ -65,7 +79,7 @@ function readRoute() {
   const selection = query.get("topic");
   if (!rest && Object.hasOwn(lookup, kind) && id && Object.hasOwn(lookup[kind], id)) {
     const tab = query.get("tab");
-    const material = kind === "lesson" && Object.hasOwn(lessons[id].tabs, tab) ? lessons[id].tabs[tab] : null;
+    const material = kind === "lesson" && Object.hasOwn(lessons[id]?.tabs ?? {}, tab) ? lessons[id].tabs[tab] : null;
     const volumeTab = kind === "lessons" && (tab === "glossary" || (tab === "appendix" && Object.hasOwn(bookAppendices, id)));
     const anchor = query.get("section");
     return { kind, id, selection: kind !== "lessons" && Object.hasOwn(topics, selection) ? selection : "",
@@ -701,7 +715,7 @@ function renderGlossaryPage() {
   const input = h("volume-word-search");
   if (!input) return;
   const terms = normalize(input.value).split(" ").filter(Boolean);
-  const matched = volumeGlossaries[route.id].filter(entry => {
+  const matched = (volumeGlossaries[route.id] ?? []).filter(entry => {
     const text = normalize(entry.word + " " + entry.meaning);
     return terms.every(term => text.includes(term));
   });
@@ -727,7 +741,15 @@ function pageTargets(volume, page, entry) {
   return Object.keys(lesson.tabs).map(tab => ({ lesson: lesson.id, tab }));
 }
 
-function openBookPage(volume, page) {
+async function openBookPage(volume, page) {
+  if (!client.data.bookPages) {
+    try {
+      await loadScript("./backend/book-pages.js");
+    } catch {
+      return;
+    }
+    bookPages = client.data.bookPages;
+  }
   const entry = bookPages[volume]?.[page];
   if (!entry) return;
   const targets = pageTargets(volume, page, entry);
@@ -806,8 +828,48 @@ function showInspector() {
   h("announcement").textContent = inspector.querySelector("h3")?.textContent ?? "";
 }
 
-function showRoute() {
+function loadScript(path) {
+  return new Promise((resolve, reject) => {
+    const script = document.createElement("script");
+    script.src = path;
+    script.async = true;
+    script.onload = () => resolve();
+    script.onerror = () => reject(new Error(path));
+    document.head.append(script);
+  });
+}
+
+const pendingLessons = new Map();
+
+function ensureLesson(id) {
+  const lesson = lessons[id];
+  if (!lesson || lesson.tabs) return Promise.resolve();
+  if (!pendingLessons.has(id)) {
+    pendingLessons.set(id, loadScript(`./backend/lessons/${id}.js`).then(() => {
+      if (!lesson.tabs) lesson.tabs = {};
+      if (!lesson.vocabulary) lesson.vocabulary = {};
+    }).catch(() => {
+      lesson.tabs = {};
+      lesson.vocabulary = {};
+    }));
+  }
+  return pendingLessons.get(id);
+}
+
+let routeRequest = 0;
+
+async function showRoute() {
+  const request = ++routeRequest;
   route = readRoute();
+  if (route.kind === "lesson") {
+    await ensureLesson(route.id);
+    if (request !== routeRequest) return;
+    route = readRoute();
+  }
+  if (route.kind === "lessons" && (route.tab === "glossary" || route.tab === "appendix")) {
+    await ensureGlossaries();
+    if (request !== routeRequest) return;
+  }
   const selected = nodeDetailId();
   const courseMaterial = !selected && (route.kind === "lesson" || route.kind === "lessons");
   const detailLabel = courseMaterial ? "课程材料" : "知识详情";
@@ -871,6 +933,10 @@ async function showSearch() {
     return;
   }
   const request = ++searchRequest;
+  if (!Array.isArray(client.data.searchRecords)) {
+    results.innerHTML = '<p class="search-summary" role="status">正在载入检索索引，首次搜索需要一点时间…</p>';
+    results.hidden = false;
+  }
   try {
     const { hits, total } = await client.search(text);
     if (request !== searchRequest) return;
@@ -1053,6 +1119,7 @@ results.addEventListener("click", event => {
   if (item.hash === location.hash) setDetail(true);
   h("graph-stage").focus({ preventScroll: true });
 });
+searchInput.addEventListener("focus", () => client.preloadSearch?.(), { once: true });
 h("clear-search").addEventListener("click", () => {
   clearSearch();
   searchInput.focus();
@@ -1088,5 +1155,6 @@ h("references-content").innerHTML = `<p>教材位置采用印刷页码。图谱�
   <ul class="sources-list">${Object.values(sources).map(source => `<li>${sourceAnchor(source)}<p>${safe(source[2])}</p></li>`).join("")}</ul>`;
 h("reference-button").addEventListener("click", () => h("references").showModal());
 window.addEventListener("hashchange", showRoute);
-showRoute();
-h("startup-status").hidden = true;
+showRoute().finally(() => {
+  h("startup-status").hidden = true;
+});
