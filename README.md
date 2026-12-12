@@ -20,20 +20,27 @@ index.html                页面入口
 frontend/style.css        样式
 frontend/app.js           导航、检索、详情面板等交互
 frontend/graph.js         语法图谱绘制
-backend/course-data.js    课程数据（由任课教师的项目构建生成）
-backend/course-client.js  数据读取与本地检索
+backend/course-data.js    首屏数据：图谱、课次目录和课次元数据
+backend/course-client.js  数据读取与页面内检索
+backend/lessons/          每个课次的课文、词汇等栏目，打开课次时加载
+backend/glossaries.js     分册词汇总表，打开「全册词汇」时加载
+backend/search-index.js   全文检索索引，首次搜索时加载
+backend/book-pages.js     教材页码文字，打开页码窗口时加载
+backend/practice.js       练习参考答案，提交作答时加载
 audio/                    录音，按册次和课次存放
 textbook/                 两册教材扫描件
 ```
 
 这是发布目录，只保留网页运行需要的文件；课程内容的编辑在任课教师的本地项目里完成，改完后重新构建并更新本目录。
 
+首屏只加载图谱、课次目录和课次元数据（gzip 约 190 KB），其余内容在用到时再取，避免一次下载十几兆。
+
 ## 使用说明
 
 - 直接用浏览器打开，手机、平板、电脑都能看。
 - 点图谱节点打开右侧详情；点 ✕、按 Esc 或点左侧「语法图谱」收起，图谱恢复全宽。
 - 窄屏下左侧导航收为浮层，点左下角「目录」唤出，点面板外或 ✕ 收起。
-- 录音体积较大，首次播放需要等待加载。
+- 首次搜索要加载检索索引，结果会稍晚出现；之后搜索即时返回。录音体积较大，首次播放需要等待加载。
 
 ## 说明
 
