@@ -106,6 +106,10 @@ kbd { color: var(--soft); background: var(--panel-2); border: 1px solid var(--bo
 .map-icon::before { content: ""; position: absolute; inset: 4px 0 auto; top: 7px; width: 14px; border-top: 1px solid currentColor; transform: rotate(43deg); }
 .book-icon { height: 13px; width: 14px; border: 1px solid currentColor; border-radius: 2px; }
 .book-icon::after { content: ""; position: absolute; height: 11px; left: 4px; border-left: 1px solid currentColor; }
+.reading-icon { width: 16px; height: 13px; border: 1px solid currentColor; border-radius: 2px; }
+.reading-icon::before, .reading-icon::after { content: ""; position: absolute; top: 3px; width: 7px; border-top: 1px solid currentColor; }
+.reading-icon::before { left: 2px; box-shadow: 0 3px 0 currentColor; }
+.reading-icon::after { right: 2px; box-shadow: 0 3px 0 currentColor; }
 .graph-panel {
   --space: clamp(14px, 1.7vw, 27px);
   position: relative; height: 100%; display: flex; flex-direction: column; min-width: 0;
@@ -296,6 +300,40 @@ kbd { color: var(--soft); background: var(--panel-2); border: 1px solid var(--bo
 .close-detail:hover { color: var(--white); }
 .detail-scroll { flex: 1; min-height: 0; overflow: auto; padding: 18px clamp(16px, 2.6vw, 38px) 44px; overscroll-behavior: contain; scrollbar-gutter: stable; scrollbar-width: thin; scrollbar-color: #50576d transparent; }
 #inspector-content { max-width: 860px; margin-inline: auto; }
+@media (min-width: 841px) {
+  .study-room[data-reading="true"][data-detail="open"] .graph-panel { margin-right: min(82%, 1120px); }
+  .study-room[data-reading="true"] .detail-panel { width: min(82%, calc(100% - 220px)); }
+  .study-room[data-reading="true"] #inspector-content { max-width: 1080px; }
+}
+.reading-pager { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin: 14px 0 4px; }
+.reading-pager a { color: #b3dfd3; font-size: .86rem; }
+.reading-content { margin-top: 14px; }
+.reading-content :is(h1,h2,h3) { color: var(--white); line-height: 1.4; margin: 1.35rem 0 .65rem; }
+.reading-content h1 { font-size: 1.42rem; }
+.reading-content h2 { font-size: 1.22rem; }
+.reading-content h3 { font-size: 1.06rem; }
+.reading-content table { font-size: .9rem; }
+.reading-content blockquote { border-left: 3px solid #746745; padding-left: 13px; color: var(--soft); }
+.reading-group-title { display: block; padding: 13px 12px 7px; color: #d8c9a6; font-size: .78rem; letter-spacing: .08em; }
+.reading-lesson-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; list-style: none; padding: 0; margin: 10px 0 0; }
+.reading-lesson-grid a { display: grid; grid-template-columns: 34px minmax(0,1fr); gap: 9px; padding: 11px; border: 1px solid #343a4d; border-radius: 11px; background: #1d2130; }
+.reading-lesson-grid a:hover, .reading-lesson-grid a:focus-visible { border-color: #7a6b49; background: #252a3b; }
+.reading-lesson-no { color: #e6cc94; font-variant-numeric: tabular-nums; font-weight: 700; }
+.reading-lesson-name { min-width: 0; display: grid; gap: 3px; }
+.reading-lesson-name strong { color: var(--white); font-size: .9rem; }
+.reading-lesson-name small { color: var(--soft); overflow-wrap: anywhere; font-size: .76rem; line-height: 1.35; }
+.reading-badges { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 5px; }
+.reading-badges i { font-style: normal; font-size: .72rem; color: #b9c7c2; border: 1px solid #3c4a50; border-radius: 999px; padding: 2px 7px; background: #202a31; }
+.reading-test-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; list-style: none; padding: 0; margin: 10px 0 0; }
+.reading-test-grid a { display: grid; gap: 4px; padding: 10px; border: 1px solid #343a4d; border-radius: 10px; background: #1d2130; }
+.reading-test-grid strong { color: #e6cc94; font-size: .84rem; }
+.reading-test-grid span { color: var(--soft); font-size: .74rem; }
+.reading-mode-tabs { display: flex; flex-wrap: wrap; gap: 7px; margin: 10px 0 0; }
+.reading-mode-tabs a { padding: 6px 11px; border: 1px solid #3a4155; border-radius: 999px; color: var(--soft); font-size: .82rem; }
+.reading-mode-tabs a[aria-current="page"] { color: #f1d9a6; border-color: #756644; background: #3a3326; }
+@media (max-width: 720px) {
+  .reading-lesson-grid, .reading-test-grid { grid-template-columns: 1fr; }
+}
 .detail-scroll:focus-visible { outline-offset: -3px; }
 
 /* ---------- Mobile directory toggle ---------- */

@@ -5,7 +5,12 @@ if (!client?.data) {
   throw new Error("Course data is missing");
 }
 const { domains, groups, topics, lessons, sources, relations, materials, tabNames, volumeNames, shortcuts,
-  indexes } = client.data;
+  indexes, readings = {} } = client.data;
+const readingLessons = readings.lessons ?? [];
+const readingTests = readings.tests ?? [];
+const readingDocs = readings.docs ?? [];
+const readingLessonByNumber = new Map(readingLessons.map(item => [item.number, item]));
+const readingTestByNumber = new Map(readingTests.map(item => [item.number, item]));
 let bookPages = client.data.bookPages ?? {};
 const domainById = Object.fromEntries(domains.map(domain => [domain.id, domain]));
 const byId = Object.fromEntries(groups.map(group => [group.id, group]));
@@ -38,6 +43,21 @@ function ensureGlossaries() {
     sortGlossaries();
   }).catch(() => {});
   return glossariesLoading;
+}
+
+let readingPages = client.data.readingPages ?? {};
+let readingsLoading = null;
+let readingsError = false;
+function ensureReadings() {
+  if (Object.keys(readingPages).length || (!readingLessons.length && !readingTests.length && !readingDocs.length)) {
+    return Promise.resolve();
+  }
+  readingsError = false;
+  readingsLoading ??= loadScript("./backend/readings.js").then(() => {
+    readingPages = client.data.readingPages ?? {};
+    if (!Object.keys(readingPages).length) readingsError = true;
+  }).catch(() => { readingsError = true; }).finally(() => { readingsLoading = null; });
+  return readingsLoading;
 }
 const bookAppendices = indexes.appendices;
 const glossaryPageSize = 60;
@@ -77,6 +97,43 @@ function readRoute() {
   const lookup = { domain: domainById, group: byId, section: sections, topic: topics, lesson: lessons, lessons: volumeNames };
   const query = new URLSearchParams(params);
   const selection = query.get("topic");
+  if (kind === "readings" && !id) return { kind: "readings", id: "", tab: "", anchor: "" };
+  if (kind === "reading-lesson" && !rest && readingLessonByNumber.has(Number(id))) {
+    const item = readingLessonByNumber.get(Number(id));
+    const requestedTab = query.get("tab");
+    const tab = item.tabs.includes(requestedTab) ? requestedTab : item.tabs[0];
+    const defaultMode = item.hasBilingual ? "bilingual" : "ro";
+    const requestedMode = query.get("mode");
+    const mode = tab === "text"
+      ? ((requestedMode === "ro" && item.hasOriginal) || (requestedMode === "bilingual" && item.hasBilingual)
+        ? requestedMode : defaultMode)
+      : "";
+    return { kind: "reading-lesson", id: item.id, number: item.number, tab, mode, anchor: "" };
+  }
+  if (kind === "reading-test" && !rest && readingTestByNumber.has(Number(id))) {
+    const item = readingTestByNumber.get(Number(id));
+    const requestedTab = query.get("tab");
+    const tab = item.tabs.includes(requestedTab) ? requestedTab : item.tabs[0];
+    return { kind: "reading-test", id: item.id, number: item.number, tab, mode: "", anchor: "" };
+  }
+  if (kind === "reading-doc" && !rest && readingDocs.some(item => item.id === id)) {
+    return { kind: "reading-doc", id, tab: "", mode: "", anchor: "" };
+  }
+  if (kind === "reading-doc") return { kind: "readings", id: "", tab: "", anchor: "" };
+  if (kind === "reading" && !rest) {
+    if (["reading-00", "reading-07", "reading-08", "reading-10", "reading-11", "reading-12"].includes(id)) {
+      return { kind: "readings", id: "", tab: "", anchor: "" };
+    }
+    if (/^reading-\d{2}$/.test(id)) {
+      const number = Number(id.slice(-2));
+      if (readingLessonByNumber.has(number)) {
+        const item = readingLessonByNumber.get(number);
+        return { kind: "reading-lesson", id: item.id, number, tab: item.tabs[0],
+          mode: item.hasBilingual ? "bilingual" : "ro", anchor: "" };
+      }
+    }
+    return { kind: "readings", id: "", tab: "", anchor: "" };
+  }
   if (!rest && Object.hasOwn(lookup, kind) && id && Object.hasOwn(lookup[kind], id)) {
     const tab = query.get("tab");
     const material = kind === "lesson" && Object.hasOwn(lessons[id]?.tabs ?? {}, tab) ? lessons[id].tabs[tab] : null;
@@ -103,6 +160,28 @@ function lessonHref(id, tab = "", topic = "", anchor = "") {
   if (anchor) params.set("section", anchor);
   const query = params.toString();
   return `#lesson/${id}${query ? "?" + query : ""}`;
+}
+
+function readingLessonHref(number, tab = "", mode = "") {
+  const params = new URLSearchParams();
+  if (tab) params.set("tab", tab);
+  if (mode) params.set("mode", mode);
+  const query = params.toString();
+  return `#reading-lesson/${number}${query ? "?" + query : ""}`;
+}
+
+function readingTestHref(number, tab = "") {
+  const query = tab ? `?tab=${encodeURIComponent(tab)}` : "";
+  return `#reading-test/${number}${query}`;
+}
+
+function readingDocHref(id) {
+  return `#reading-doc/${id}`;
+}
+
+function readingLessonTitle(item) {
+  if (!item) return "补充阅读";
+  return item.zhTitle ? `第${item.number}课 · ${item.zhTitle}` : `第${item.number}课`;
 }
 
 function topicCount(group) {
@@ -332,6 +411,10 @@ function lessonScene(lesson) {
 function viewKey(view) {
   if (view.selection) return `focus:${view.kind}:${view.id}:${view.selection}`;
   if (view.kind === "map") return "map";
+  if (view.kind === "readings") return "readings";
+  if (view.kind === "reading-lesson") return `reading-lesson:${view.number}:${view.tab}:${view.mode}`;
+  if (view.kind === "reading-test") return `reading-test:${view.number}:${view.tab}`;
+  if (view.kind === "reading-doc") return "reading-doc:" + view.id;
   const prefix = { domain: "d:", group: "g:", section: "s:", topic: "t:", lesson: "l:", lessons: "v:" };
   return prefix[view.kind] + view.id;
 }
@@ -340,6 +423,7 @@ function buildScene(view, previous) {
   if (!view.selection && view.kind === "map") return homeScene;
   if (!view.selection && view.kind === "lesson") return lessonScene(lessons[view.id]);
   if (view.kind === "lessons") return volumeScene(view.id);
+  if (["readings", "reading-lesson", "reading-test", "reading-doc"].includes(view.kind)) return homeScene;
   return grammarFocus(view, previous);
 }
 
@@ -370,6 +454,26 @@ function renderHeading() {
     title = volumeNames[id];
     const numbers = courses.filter(lesson => lesson.volume === Number(id)).map(lesson => lesson.number);
     caption = numbers.length === 1 ? `第 ${numbers[0]} 课` : `第 ${numbers[0]}–${numbers.at(-1)} 课`;
+  } else if (kind === "readings" || kind.startsWith("reading-")) {
+    parts = [["语法图谱", "#map"], ["补充阅读", "#readings"]];
+    if (kind === "reading-lesson") {
+      const item = readingLessonByNumber.get(route.number);
+      title = readingLessonTitle(item);
+      caption = item?.roTitle ?? "Lecția " + route.number;
+      parts.push([title, readingLessonHref(route.number, route.tab, route.mode)]);
+    } else if (kind === "reading-test") {
+      title = `高级测试 ${route.number}`;
+      caption = "Teste pentru avansați";
+      parts.push([title, readingTestHref(route.number, route.tab)]);
+    } else if (kind === "reading-doc") {
+      const doc = readingDocs.find(item => item.id === id);
+      title = doc?.title ?? "补充阅读资料";
+      caption = doc?.group ?? "";
+      parts.push([title, readingDocHref(id)]);
+    } else {
+      title = "补充阅读材料";
+      caption = "Lecții, vocabular, gramatică și aplicații";
+    }
   } else if (scene.mode === "focus") {
     const topic = key ? topics[key] : null;
     const unit = topic ?? ({ domain: domainById, group: byId, section: sections }[kind][id]);
@@ -400,13 +504,49 @@ function activeGroup() {
 function renderSidebar() {
   const { kind, id } = route;
   const isLessons = kind === "lessons" || kind === "lesson";
+  const isReadings = kind === "readings" || kind.startsWith("reading-");
+  const isMap = !isLessons && !isReadings;
   const sideScroll = side.scrollTop;
-  h("map-nav").toggleAttribute("data-current", !isLessons);
+  h("map-nav").toggleAttribute("data-current", isMap);
   h("lesson-nav-link").toggleAttribute("data-current", isLessons);
-  h("map-nav").setAttribute("aria-current", !isLessons ? "true" : "false");
+  h("reading-nav-link").toggleAttribute("data-current", isReadings);
+  h("map-nav").setAttribute("aria-current", isMap ? "true" : "false");
   h("lesson-nav-link").setAttribute("aria-current", isLessons ? "true" : "false");
+  h("reading-nav-link").setAttribute("aria-current", isReadings ? "true" : "false");
   h("lesson-nav-link").href = routeUrl("lessons", selectedVolume);
-  if (isLessons) {
+  if (isReadings) {
+    side.innerHTML = `
+      <section class="sidebar-domain">
+        <a class="domain-link" href="#readings">
+          <strong>补充阅读总览</strong><span lang="ro">Lectură suplimentară</span>
+        </a>
+      </section>
+      <section class="sidebar-domain">
+        <strong class="reading-group-title">补充教材课次 · ${readingLessons.length}</strong>
+        <ul class="nav-list lessons-list">${readingLessons.map(item => `
+          <li><a href="${readingLessonHref(item.number, item.tabs[0], item.hasBilingual ? "bilingual" : "ro")}"
+            ${kind === "reading-lesson" && route.number === item.number ? 'aria-current="page"' : ""}>
+            <span class="lesson-index">${String(item.number).padStart(2, "0")}</span>
+            <span>${safe(item.zhTitle || item.roTitle || `第${item.number}课`)}</span>
+          </a>`).join("")}</ul>
+      </section>
+      <section class="sidebar-domain">
+        <strong class="reading-group-title">高级测试 · ${readingTests.length}</strong>
+        <ul class="nav-list">${readingTests.map(item => `
+          <li><a href="${readingTestHref(item.number, item.tabs[0])}"
+            ${kind === "reading-test" && route.number === item.number ? 'aria-current="page"' : ""}>
+            <span>TEST ${item.number}</span>
+          </a>`).join("")}</ul>
+      </section>
+      ${readingDocs.length ? `<section class="sidebar-domain">
+        <strong class="reading-group-title">说明与附录</strong>
+        <ul class="nav-list">${readingDocs.map(item => `
+          <li><a href="${readingDocHref(item.id)}"
+            ${kind === "reading-doc" && id === item.id ? 'aria-current="page"' : ""}>
+            <span>${safe(item.title)}</span>
+          </a>`).join("")}</ul>
+      </section>` : ""}`;
+  } else if (isLessons) {
     const scoped = courses.filter(lesson => lesson.volume === selectedVolume);
     side.innerHTML = `<div class="volume-switch" aria-label="册次">${Object.entries(volumeNames).map(([volume, label]) => `<a href="#lessons/${volume}" aria-current="${Number(volume) === selectedVolume}">${safe(label)}</a>`).join("")}</div>
       <ul class="nav-list lessons-list">${scoped.map(lesson => `<li><a href="#lesson/${lesson.id}" ${kind === "lesson" && id === lesson.id ? 'aria-current="page"' : ""}>
@@ -432,7 +572,7 @@ function renderSidebar() {
     </section>`).join("");
   }
   side.scrollTop = sideScroll;
-  const current = side.querySelector(".lessons-list [aria-current='page']");
+  const current = side.querySelector(".lessons-list [aria-current='page'], .nav-list [aria-current='page']");
   if (current) {
     const outer = side.getBoundingClientRect(), inner = current.getBoundingClientRect();
     if (inner.bottom > outer.bottom) side.scrollTop += inner.bottom - outer.bottom + 12;
@@ -786,6 +926,163 @@ function renderOverview() {
   </article>`;
 }
 
+const READING_TAB_LABELS = {
+  text: "课文", vocab: "词汇", grammar: "语法", practice: "练习",
+  communication: "交际用语", phonetics: "语音", exercises: "试题", reading: "阅读对照",
+};
+
+function readingDefaultHref(item, kind = "lesson") {
+  if (kind === "test") return readingTestHref(item.number, item.tabs[0]);
+  return readingLessonHref(item.number, item.tabs[0], item.hasBilingual ? "bilingual" : "ro");
+}
+
+function readingPagerLink(href, label, arrow) {
+  return href
+    ? `<a href="${href}">${arrow} ${label}</a>`
+    : "<span></span>";
+}
+
+function readingLessonPager(number) {
+  const index = readingLessons.findIndex(item => item.number === number);
+  const previous = readingLessons[index - 1];
+  const next = readingLessons[index + 1];
+  let previousHtml = readingPagerLink("", "", "←");
+  let nextHtml = readingPagerLink("", "", "→");
+
+  if (previous) {
+    previousHtml = readingPagerLink(readingDefaultHref(previous), `第${previous.number}课`, "←");
+  }
+  if (next) {
+    nextHtml = readingPagerLink(readingDefaultHref(next), `第${next.number}课`, "→");
+  } else if (number === 34 && readingTests.length) {
+    const firstTest = readingTests.find(item => item.number === 1) || readingTests[0];
+    nextHtml = readingPagerLink(readingDefaultHref(firstTest, "test"), `TEST ${firstTest.number}`, "→");
+  }
+  return `<nav class="reading-pager" aria-label="课次翻页">${previousHtml}${nextHtml}</nav>`;
+}
+
+function readingTestPager(number) {
+  const index = readingTests.findIndex(item => item.number === number);
+  const previous = readingTests[index - 1];
+  const next = readingTests[index + 1];
+  let previousHtml = readingPagerLink("", "", "←");
+  let nextHtml = readingPagerLink("", "", "→");
+
+  if (previous) {
+    previousHtml = readingPagerLink(readingDefaultHref(previous, "test"), `TEST ${previous.number}`, "←");
+  } else if (number === 1 && readingLessons.length) {
+    const lastLesson = readingLessons.find(item => item.number === 34) || readingLessons.at(-1);
+    previousHtml = readingPagerLink(readingDefaultHref(lastLesson), `第${lastLesson.number}课`, "←");
+  }
+  if (next) {
+    nextHtml = readingPagerLink(readingDefaultHref(next, "test"), `TEST ${next.number}`, "→");
+  }
+  return `<nav class="reading-pager" aria-label="测试翻页">${previousHtml}${nextHtml}</nav>`;
+}
+
+function readingTabs(tabs, hrefFor, activeTab) {
+  return `<nav class="lesson-tabs reading-tabs" aria-label="课次栏目">
+    ${tabs.map(tab => `<a href="${hrefFor(tab)}" ${tab === activeTab ? 'aria-current="page"' : ""}>
+      ${READING_TAB_LABELS[tab] ?? tab}
+    </a>`).join("")}
+  </nav>`;
+}
+
+function readingLoading(title, subtitle = "") {
+  return `<article class="reading-panel">
+    <a class="detail-category" href="#readings">← 返回补充阅读总览</a>
+    ${detailsTitle(title, subtitle)}
+    <p class="pane-note">${readingsError ? "阅读内容包加载失败，请重新运行构建后刷新页面。" : "正在加载阅读内容……"}</p>
+  </article>`;
+}
+
+function renderReadingsHome() {
+  return `<article class="reading-panel">
+    ${detailsTitle("补充阅读材料", "Lectură suplimentară")}
+    <p class="pane-note">源自 Mona Moldoveanu Pologea《Limba română pentru străini》（2010）。已按原书第 1–34 课和 TEST 1–16 归类；每课的词汇、语法、课文、练习和交际表达在对应课次标签中查看。原始 PDF 与 OCR 工作文件保留在本地文件夹，不打入网页资源包。</p>
+
+    ${detailSection(`补充教材课次（${readingLessons.length}）`, `<ul class="reading-lesson-grid">
+      ${readingLessons.map(item => `<li><a href="${readingDefaultHref(item)}">
+        <span class="reading-lesson-no">${String(item.number).padStart(2, "0")}</span>
+        <span class="reading-lesson-name">
+          <strong>${safe(item.zhTitle || `第${item.number}课`)}</strong>
+          <small lang="ro">${safe(item.roTitle || `Lecția ${item.number}`)}</small>
+        </span>
+        <span class="reading-badges">${item.tabs.map(tab =>
+          `<i>${READING_TAB_LABELS[tab] ?? tab}</i>`).join("")}</span>
+      </a></li>`).join("")}
+    </ul>`)}
+
+    ${detailSection(`高级测试（${readingTests.length}）`, `<ul class="reading-test-grid">
+      ${readingTests.map(item => `<li><a href="${readingDefaultHref(item, "test")}">
+        <strong>TEST ${item.number}</strong>
+        <span>${item.tabs.map(tab => READING_TAB_LABELS[tab] ?? tab).join(" · ")}</span>
+      </a></li>`).join("")}
+    </ul>`)}
+
+    ${readingDocs.length ? detailSection("说明与附录", relatedRows(readingDocs.map(item => ({
+      title: item.title,
+      meta: item.group,
+      url: readingDocHref(item.id),
+    })))) : ""}
+  </article>`;
+}
+
+function renderReadingLesson(number, tab, mode) {
+  const item = readingLessonByNumber.get(number);
+  if (!item) return renderReadingsHome();
+  const contentKey = tab === "text"
+    ? `lesson-${String(number).padStart(2, "0")}-text${mode === "bilingual" ? "-zh" : ""}`
+    : `lesson-${String(number).padStart(2, "0")}-${tab}`;
+  const page = readingPages[contentKey];
+  if (!page) return readingLoading(readingLessonTitle(item), item.roTitle);
+
+  const modeTabs = tab === "text" && item.hasOriginal && item.hasBilingual
+    ? `<nav class="reading-mode-tabs" aria-label="课文语言模式">
+        <a href="${readingLessonHref(number, "text", "bilingual")}" ${mode === "bilingual" ? 'aria-current="page"' : ""}>罗中对照</a>
+        <a href="${readingLessonHref(number, "text", "ro")}" ${mode === "ro" ? 'aria-current="page"' : ""}>罗马尼亚语原文</a>
+      </nav>`
+    : "";
+
+  return `<article class="reading-panel">
+    <a class="detail-category" href="#readings">补充阅读总览</a>
+    ${detailsTitle(readingLessonTitle(item), item.roTitle)}
+    ${readingLessonPager(number)}
+    ${readingTabs(item.tabs, currentTab => readingLessonHref(number, currentTab,
+      currentTab === "text" ? (currentTab === tab ? mode : (item.hasBilingual ? "bilingual" : "ro")) : ""), tab)}
+    ${modeTabs}
+    <div class="course-markdown reading-content" lang="${mode === "ro" ? "ro" : "zh-CN"}">${page.html}</div>
+    ${readingLessonPager(number)}
+  </article>`;
+}
+
+function renderReadingTest(number, tab) {
+  const item = readingTestByNumber.get(number);
+  if (!item) return renderReadingsHome();
+  const page = readingPages[`test-${String(number).padStart(2, "0")}-${tab}`];
+  if (!page) return readingLoading(`TEST ${number}`, "Teste pentru avansați");
+  return `<article class="reading-panel">
+    <a class="detail-category" href="#readings">补充阅读总览</a>
+    ${detailsTitle(`TEST ${number}`, "Teste pentru avansați")}
+    ${readingTestPager(number)}
+    ${readingTabs(item.tabs, currentTab => readingTestHref(number, currentTab), tab)}
+    <div class="course-markdown reading-content" lang="zh-CN">${page.html}</div>
+    ${readingTestPager(number)}
+  </article>`;
+}
+
+function renderReadingDoc(id) {
+  const item = readingDocs.find(doc => doc.id === id);
+  const page = readingPages[id];
+  if (!item) return renderReadingsHome();
+  if (!page) return readingLoading(item.title, item.group);
+  return `<article class="reading-panel">
+    <a class="detail-category" href="#readings">补充阅读总览</a>
+    ${detailsTitle(item.title, item.group)}
+    <div class="course-markdown reading-content" lang="zh-CN">${page.html}</div>
+  </article>`;
+}
+
 function showPracticeReference(form, reference, focus = false) {
   const panel = form.querySelector(".practice-reference");
   panel.innerHTML = `<strong>${safe(reference.title)}</strong>${reference.html}`;
@@ -795,19 +1092,25 @@ function showPracticeReference(form, reference, focus = false) {
 
 function showInspector() {
   const key = nodeDetailId();
-  const inspection = `${route.kind}/${route.id}/${key}/${route.tab ?? ""}/${route.anchor ?? ""}`;
+  const inspection = `${route.kind}/${route.id}/${key}/${route.tab ?? ""}/${route.mode ?? ""}/${route.anchor ?? ""}`;
   if (inspection === lastInspected) return;
   lastInspected = inspection;
   const { kind, id } = route;
   const scroller = h("inspector-scroll");
   if (readingKey) readingPositions.set(readingKey, scroller.scrollTop);
-  readingKey = kind === "lesson" && !key && route.tab ? `${id}/${route.tab}` : "";
+  readingKey = kind === "lesson" && !key && route.tab
+    ? `${id}/${route.tab}`
+    : (kind.startsWith("reading-") ? `${kind}/${id}/${route.tab ?? ""}/${route.mode ?? ""}` : "");
   if (key) inspector.innerHTML = renderTopic(topics[key]);
   else if (kind === "domain") inspector.innerHTML = renderDomain(domainById[id]);
   else if (kind === "group") inspector.innerHTML = renderGroup(byId[id]);
   else if (kind === "section") inspector.innerHTML = renderSection(sections[id]);
   else if (kind === "lesson") inspector.innerHTML = renderLesson(lessons[id]);
   else if (kind === "lessons") inspector.innerHTML = renderVolume(id);
+  else if (kind === "readings") inspector.innerHTML = renderReadingsHome();
+  else if (kind === "reading-lesson") inspector.innerHTML = renderReadingLesson(route.number, route.tab, route.mode);
+  else if (kind === "reading-test") inspector.innerHTML = renderReadingTest(route.number, route.tab);
+  else if (kind === "reading-doc") inspector.innerHTML = renderReadingDoc(id);
   else inspector.innerHTML = renderOverview();
 
   mountLessonRecording(lessons[id], route.tab);
@@ -870,11 +1173,20 @@ async function showRoute() {
     await ensureGlossaries();
     if (request !== routeRequest) return;
   }
+  if (route.kind === "readings" || route.kind.startsWith("reading-")) {
+    await ensureReadings();
+    if (request !== routeRequest) return;
+    route = readRoute();
+  }
   const selected = nodeDetailId();
+  const isReadingRoute = route.kind === "readings" || route.kind.startsWith("reading-");
   const courseMaterial = !selected && (route.kind === "lesson" || route.kind === "lessons");
-  const detailLabel = courseMaterial ? "课程材料" : "知识详情";
+  const detailLabel = isReadingRoute ? "补充阅读" : (courseMaterial ? "课程材料" : "知识详情");
   h("inspector-label").textContent = detailLabel;
-  h("detail-kicker").textContent = courseMaterial ? "课程材料 · Materiale de curs" : "语法图谱 · Gramatică";
+  h("detail-kicker").textContent = isReadingRoute
+    ? "补充阅读 · Lectură suplimentară"
+    : (courseMaterial ? "课程材料 · Materiale de curs" : "语法图谱 · Gramatică");
+  workspace.dataset.reading = String(isReadingRoute);
   const nextKey = viewKey(route);
   if (scene?.key !== nextKey) {
     scene = buildScene(route, scene);
@@ -887,7 +1199,7 @@ async function showRoute() {
   if (currentHash !== previousHash) {
     renderSidebar();
     setNavigation(false);
-    setDetail(!!selected || route.kind === "lesson" || !!route.tab);
+    setDetail(!!selected || route.kind === "lesson" || !!route.tab || isReadingRoute);
   }
   h("graph-return").hidden = scene.mode !== "focus";
   showInspector();
@@ -1090,7 +1402,7 @@ workspace.addEventListener("click", event => {
   const link = event.target.closest(".sidebar a, .graph-heading a");
   if (link?.hash !== location.hash) return;
   setNavigation(false);
-  if (nodeDetailId() || route.kind === "lesson" || route.tab) setDetail(true);
+  if (nodeDetailId() || route.kind === "lesson" || route.tab || route.kind === "readings" || route.kind.startsWith("reading-")) setDetail(true);
 });
 
 searchInput.addEventListener("input", event => {
