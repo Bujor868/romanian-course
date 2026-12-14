@@ -1,0 +1,72 @@
+{
+  "forms": [
+    "DOOM³ · 词形检索说明",
+    "https://doom.lingv.ro/indrumari",
+    "核对名词性、复数、格形式和动词的代表变位。"
+  ],
+  "doom": [
+    "DOOM³ · 正字法总论",
+    "https://doom.lingv.ro/studiu_introductiv",
+    "查字母、拼写、发音及连字符规范。"
+  ],
+  "orthography": [
+    "DOOM³ · 固定形式的拼写",
+    "https://doom.lingv.ro/studiu_introductiv/scriere_compuse",
+    "核对 același、niciun 等的连写和分写。"
+  ],
+  "verbs": [
+    "Dana Cojocaru · Romanian Verbs: Moods and Tenses",
+    "https://slaviccenters.duke.edu/sites/slaviccenters.duke.edu/files/site-images/2016_romanian_verbs_conjugated.pdf",
+    "查动词的时态、式与用法对照。"
+  ],
+  "cojocaru": [
+    "Dana Cojocaru · Romanian Grammar",
+    "https://www.lafrikitiva.com/wp-content/uploads/2024/09/stand_alone_romanian.pdf",
+    "查名词、代词、数词、动词及相关句型。"
+  ],
+  "care": [
+    "dexonline · care",
+    "https://dexonline.ro/definitie/care",
+    "查 care 的疑问、关系用法及格变化。"
+  ],
+  "loc": [
+    "dexonline · loc",
+    "https://dexonline.ro/definitie/loc",
+    "对照 în loc de 与 în loc să。"
+  ],
+  "ice": [
+    "dexonline · gheață",
+    "https://dexonline.ro/definitie/ghea%C8%9B%C4%83",
+    "查 a sparge gheața 一类熟语的释义。"
+  ],
+  "circum": [
+    "dexonline · circumstanțială",
+    "https://dexonline.ro/definitie/circumstan%C8%9Bial%C4%83/909851",
+    "对照传统语法中的若干状语从句名称。"
+  ],
+  "academy": [
+    "罗马尼亚科学院 · Gramatica limbii române（句法卷目录）",
+    "https://biblioteca.valahia.ro/wp-content/uploads/2022/05/Gramaticalimbiiromanevol2Enuntul.pdf",
+    "按 grup nominal、grup verbal 等名称查询句法词组。"
+  ],
+  "nominal-source": [
+    "Delia Ioana Sima · Locuțiunea substantivală",
+    "https://cdn4.libris.ro/userdocspdf/1211/Gramatica%20limbii%20romane%20prin%20metode%20rapide%20-%20Delia%20Ioana%20Sima.pdf",
+    "固定名词词组的性质和例子。"
+  ],
+  "regret": [
+    "dexonline · regret",
+    "https://dexonline.ro/definitie/regret",
+    "părere de rău 的整体意义。"
+  ],
+  "seama": [
+    "dexonline · seamă",
+    "https://dexonline.ro/definitie/seam%C4%83",
+    "查 a-și da seama 等固定表达。"
+  ],
+  "gender-source": [
+    "Diacronia · Moțiunea la substantivele animate",
+    "https://www.diacronia.ro/ro/indexing/details/A6458/pdf",
+    "查性别构词及语法性别固定的名词。"
+  ]
+}

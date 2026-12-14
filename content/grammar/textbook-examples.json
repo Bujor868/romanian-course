@@ -1,0 +1,50 @@
+{
+  "phrase-seama": [
+    {
+      "lesson": "2-18",
+      "page": 347,
+      "label": "教材动词词组例句",
+      "example": true
+    }
+  ],
+  "phrase-ice": [
+    {
+      "lesson": "2-21",
+      "page": 406,
+      "label": "教材熟语例条",
+      "example": true
+    }
+  ],
+  "vowel-change": [
+    {
+      "lesson": "1-6",
+      "page": 72,
+      "label": "教材音变例词",
+      "example": true
+    }
+  ],
+  "consonant-change": [
+    {
+      "lesson": "1-6",
+      "page": 72,
+      "label": "教材音变例词",
+      "example": true
+    }
+  ],
+  "gender-formation": [
+    {
+      "lesson": "2-20",
+      "page": 385,
+      "label": "名词变性法相关内容",
+      "example": true
+    }
+  ],
+  "epicenes": [
+    {
+      "lesson": "2-20",
+      "page": 386,
+      "label": "单一语法性别相关内容",
+      "example": true
+    }
+  ]
+}

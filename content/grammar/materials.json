@@ -1,0 +1,122 @@
+{
+  "noun-phrase": [
+    {
+      "type": "table",
+      "title": "拆开看这个名词词组",
+      "columns": [
+        "成分",
+        "例词",
+        "作用"
+      ],
+      "rows": [
+        [
+          "限定与数量",
+          "cele două",
+          "指明哪两本"
+        ],
+        [
+          "中心语",
+          "cărți",
+          "说的是书"
+        ],
+        [
+          "形容词定语",
+          "noi",
+          "说明是新的"
+        ],
+        [
+          "介词短语",
+          "de gramatică",
+          "说明是哪一类书"
+        ]
+      ]
+    }
+  ],
+  "verb-phrase": [
+    {
+      "type": "note",
+      "title": "和句法里的动词词组怎么联系",
+      "text": "在 trimite o scrisoare 里可以把 o scrisoare 换成 un mesaj。Își dă seama 里的 da seama 按固定的整体意思来记，își 随主语变化。"
+    }
+  ],
+  "alternations": [
+    {
+      "type": "table",
+      "title": "同一现象可出现在不同词形",
+      "columns": [
+        "变化场景",
+        "对应词形",
+        "关注部位"
+      ],
+      "rows": [
+        [
+          "名词复数",
+          "fată → fete",
+          "词干 a → e"
+        ],
+        [
+          "名词复数",
+          "student → studenți",
+          "词干 t → ț"
+        ],
+        [
+          "形容词性数",
+          "frumos → frumoasă",
+          "词干 o → oa"
+        ],
+        [
+          "名词变性",
+          "profesor → profesoară",
+          "词干 o → oa，并加 -ă"
+        ]
+      ]
+    },
+    {
+      "type": "exercise",
+      "title": "找出词干的变化",
+      "prompt": "从 fată 变成 fete，除了结尾 ă 变成 e，词干哪里也变了？",
+      "answer": "词干 fat- 的 a 变成了 fet- 的 e。这里既有词干元音交替，也有词尾变化。"
+    }
+  ],
+  "motion": [
+    {
+      "type": "table",
+      "title": "区分构词、不同词根和语法性",
+      "columns": [
+        "情况",
+        "例子",
+        "观察"
+      ],
+      "rows": [
+        [
+          "加后缀",
+          "student → studentă",
+          "加阴性后缀 -ă"
+        ],
+        [
+          "后缀与音变",
+          "profesor → profesoară",
+          "加 -ă，词干 o → oa"
+        ],
+        [
+          "不同词根",
+          "bărbat / femeie",
+          "用两个不同的词表达"
+        ],
+        [
+          "语法性固定",
+          "girafă",
+          "即使指雄性，名词仍是阴性"
+        ]
+      ]
+    }
+  ],
+  "phrase-seama": [
+    {
+      "type": "exercise",
+      "title": "补上反身予格",
+      "prompt": "Ana ___ dă seama că a uitat cheia. 空格中填什么？",
+      "answer": "își。Ana 是第三人称单数，își 与主语指同一人。完整句：Ana își dă seama că a uitat cheia."
+    }
+  ]
+}

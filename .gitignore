@@ -1,0 +1,25 @@
+# macOS / 编辑器
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 构建产物（发布时由 pack_static.py 重新生成）
+dist/
+
+# 大体积原始素材：不进入 Git
+audio/新编大学罗马尼亚语1/
+audio/新编大学罗马尼亚语2/
+补充阅读材料/*.pdf
+补充阅读材料/_work/
+UI design/
+
+# 内部校对报告仅保留本地，不发布到公开仓库
+补充阅读材料/校对与补全记录.md
+补充阅读材料/识别质量抽查报告.md

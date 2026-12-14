@@ -1,0 +1,250 @@
+{
+  "domains": [
+    {
+      "id": "morphology",
+      "name": "词法",
+      "romanian": "Morfologie",
+      "color": "#a99cf8",
+      "hint": "从词类和词形入手，学习性、数、格与动词变位。固定表达和语音拼写可从这里延伸复习。",
+      "groups": [
+        "nominals",
+        "pronouns",
+        "verbs",
+        "invariables",
+        "expressions",
+        "sounds"
+      ]
+    },
+    {
+      "id": "syntax",
+      "name": "句法",
+      "romanian": "Sintaxă",
+      "color": "#91d8ad",
+      "hint": "从词组到句子，学习成分如何组合，以及主句和从句之间有哪些关系。",
+      "groups": [
+        "phrases",
+        "syntax",
+        "adverbials"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "nominals",
+      "name": "名词、冠词与形容词",
+      "romanian": "Nume și adjective",
+      "hint": "性数格、冠词、变性法和比较",
+      "color": "#a99cf8",
+      "glyph": "N",
+      "domain": "morphology",
+      "short": "名词与形容词",
+      "overview": {
+        "x": -260,
+        "y": -147,
+        "samples": [
+          {
+            "topic": "motion",
+            "x": -329,
+            "y": -216,
+            "short": "变性法"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pronouns",
+      "name": "代词、限定词与数词",
+      "romanian": "Pronume și numerale",
+      "hint": "人称、指示、不定和数量",
+      "color": "#e9a2bc",
+      "glyph": "∑",
+      "domain": "morphology",
+      "short": "代词与数词",
+      "overview": {
+        "x": -103,
+        "y": -178,
+        "samples": [
+          {
+            "topic": "pron-acc-weak",
+            "x": -100,
+            "y": -248,
+            "short": "宾格短形式"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verbs",
+      "name": "动词系统",
+      "romanian": "Verbul",
+      "hint": "变位、时态、式与语态",
+      "color": "#78d1ec",
+      "glyph": "V",
+      "domain": "morphology",
+      "short": "动词系统",
+      "overview": {
+        "x": -307,
+        "y": -42,
+        "samples": [
+          {
+            "topic": "past-comp",
+            "x": -361,
+            "y": -91,
+            "short": "复合过去时",
+            "align": "east"
+          }
+        ]
+      }
+    },
+    {
+      "id": "syntax",
+      "name": "句子结构与补语",
+      "romanian": "Sintaxa propoziției",
+      "hint": "句子关系、主谓、宾语与定语",
+      "color": "#91d8ad",
+      "glyph": "S",
+      "domain": "syntax",
+      "short": "句子与补语",
+      "overview": {
+        "x": 306,
+        "y": 0,
+        "samples": [
+          {
+            "topic": "attribute",
+            "x": 360,
+            "y": -82,
+            "short": "定语与从句",
+            "align": "west"
+          }
+        ]
+      }
+    },
+    {
+      "id": "adverbials",
+      "name": "状语与状语从句",
+      "romanian": "Circumstanțiale",
+      "hint": "时间地点、原因目的、让步例外",
+      "color": "#ecc182",
+      "glyph": "C",
+      "domain": "syntax",
+      "short": "状语与从句",
+      "overview": {
+        "x": 235,
+        "y": 138,
+        "samples": [
+          {
+            "topic": "circ-opposition",
+            "x": 315,
+            "y": 214,
+            "short": "对立状语"
+          }
+        ]
+      }
+    },
+    {
+      "id": "invariables",
+      "name": "副词、介词、连词与感叹词",
+      "romanian": "Părți de vorbire neflexibile",
+      "hint": "副词修饰，介词引出成分，连词连接成分，感叹词表达语气或拟声。",
+      "color": "#92b9e8",
+      "glyph": "P",
+      "domain": "morphology",
+      "short": "不变词类",
+      "overview": {
+        "x": -112,
+        "y": 122,
+        "samples": []
+      }
+    },
+    {
+      "id": "expressions",
+      "name": "固定词组与熟语",
+      "romanian": "Locuțiuni și expresii",
+      "hint": "按整体词类学习固定词组，并用熟语和例句了解搭配。",
+      "color": "#c497f1",
+      "glyph": "L",
+      "domain": "morphology",
+      "short": "固定词组与熟语",
+      "overview": {
+        "x": -289,
+        "y": 107,
+        "samples": [
+          {
+            "topic": "verb-phrase",
+            "x": -329,
+            "y": 185,
+            "short": "固定动词词组"
+          },
+          {
+            "topic": "idiom",
+            "x": -239,
+            "y": 193,
+            "short": "熟语"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sounds",
+      "name": "语音与拼写（辅助）",
+      "romanian": "Fonetică și ortografie",
+      "hint": "从语音和拼写理解词干音变，包括复数、性别构词和动词变位中的交替。",
+      "color": "#84a9ee",
+      "glyph": "Ă",
+      "domain": "morphology",
+      "short": "语音、拼写与音变",
+      "overview": {
+        "x": -111,
+        "y": 204,
+        "samples": [
+          {
+            "topic": "alternations",
+            "x": -62,
+            "y": 259,
+            "short": "音变"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrases",
+      "name": "句法词组",
+      "romanian": "Grupuri sintactice",
+      "hint": "围绕中心词分析名词、动词、形容词、副词、介词及感叹词词组。",
+      "color": "#83d8cb",
+      "glyph": "G",
+      "domain": "syntax",
+      "short": "句法词组",
+      "overview": {
+        "x": 245,
+        "y": -143,
+        "samples": [
+          {
+            "topic": "noun-phrase",
+            "x": 320,
+            "y": -215,
+            "short": "名词词组"
+          }
+        ]
+      }
+    }
+  ],
+  "shortcuts": [
+    [
+      "noun-phrase",
+      "句法词组与定语"
+    ],
+    [
+      "idiom",
+      "日常常用表达"
+    ],
+    [
+      "alternations",
+      "词干音变、复数与变位"
+    ],
+    [
+      "motion",
+      "阳性、阴性与语法性"
+    ]
+  ]
+}
